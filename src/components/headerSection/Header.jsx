@@ -4,7 +4,7 @@ import laceImage from '../../assets/img/lace.svg';
 const Header = () => {
     return (
         <header className="header">
-            <h1>Blush Board</h1>
+            {/* <h1>Blush Board</h1> */}
         </header>
     )
 }

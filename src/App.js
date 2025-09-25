@@ -41,7 +41,7 @@ function App() {
         <button onClick={() => chooseTheme("green-theme")}>🍀</button>
         <button onClick={() => chooseTheme("blue-theme")}>🌑</button>
       </div>
-      <SideBar days={days} setDays={setDays} />
+      {/* <SideBar days={days} setDays={setDays} /> */}
       <MainSide days={days} setDays={setDays} />
     </div>
   );
