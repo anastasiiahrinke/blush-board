@@ -34,7 +34,7 @@ function App() {
   }, [theme, days]);
   return (
     <div className={`main ${theme}`}>
-      <Header />
+      {/* <Header /> */}
       <div className="theme-buttons">
         <button onClick={() => chooseTheme("dark-theme")}>🍂</button>
         <button onClick={() => chooseTheme("light-theme")}>🌸</button>
